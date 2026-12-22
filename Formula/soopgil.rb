@@ -2,38 +2,38 @@
 class Soopgil < Formula
   desc "Local, browser-based git graph + changes viewer with review-to-agent"
   homepage "https://github.com/leokang94/soopgil"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   # tarball 의 바이너리를 bin/ 에 넣기만 한 bottle 이다. bottle 을 pour 하면 source build 전 검사
   # (Xcode 버전 등)를 건너뛰고, any_skip_relocation 이라 pour 가 바이너리(와 그 서명)를 고치지 않는다.
   bottle do
-    root_url "https://github.com/leokang94/soopgil/releases/download/v0.1.2"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "d69c2e33a55ac5ae1a198fe5dac929265498e87b5d0bb9ebe9051095090d6c94"
-    sha256 cellar: :any_skip_relocation, ventura:       "e68fc0953f664ec345dec7d1c65a98974b355a7477be7c67478a0fea248fe5bb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "1f8dd29e4bd4690500f193b1425d0e0ea01ce1b29f06b5def7b1cbec928d5ae8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "afa56cca91ff12932071abeac8855ec09ff828c834436ae4ff042704e6778039"
+    root_url "https://github.com/leokang94/soopgil/releases/download/v0.1.3"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "2914c44f662477f63212c1155ed5f40d9c2b6183a8792cfdf786a9a56e53ccaf"
+    sha256 cellar: :any_skip_relocation, ventura:       "a398730fac704b105b80f34df5d07de7d5839963a44e9bc4e293507cfcbd335d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "adb57c1f64fa4bd40df4bf703735f8cd21e49459041a97ea504becff1a369905"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "3ac6bcb20ff5890c5eeea825b08b2412f17dd31b1792c77d1fcf5a8889e05d3c"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/leokang94/soopgil/releases/download/v0.1.2/soopgil-v0.1.2-darwin-arm64.tar.gz"
-      sha256 "c4477d77c308a78684929757b42e060f447c7c3dfa47b813d0e41a407022efc9"
+      url "https://github.com/leokang94/soopgil/releases/download/v0.1.3/soopgil-v0.1.3-darwin-arm64.tar.gz"
+      sha256 "5cdf740dc6c1d36a2c6d1e4d8d805b32025c8e27ba39a1635a7bd49c3725c02a"
     end
     on_intel do
-      url "https://github.com/leokang94/soopgil/releases/download/v0.1.2/soopgil-v0.1.2-darwin-x64.tar.gz"
-      sha256 "7d0b1e00472b19ff2be7804cf8e66b74f73287525b5d62da7697f0b962bc659c"
+      url "https://github.com/leokang94/soopgil/releases/download/v0.1.3/soopgil-v0.1.3-darwin-x64.tar.gz"
+      sha256 "b92b5eb5c6dbca3a8b26ca5400d9ba845332e9bbdba05bc99fb3f400f4180412"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/leokang94/soopgil/releases/download/v0.1.2/soopgil-v0.1.2-linux-arm64.tar.gz"
-      sha256 "a5380a5ec55cd2e376941cbf6f32e7831fd5e8fc40a2a971526d1c5b1248e218"
+      url "https://github.com/leokang94/soopgil/releases/download/v0.1.3/soopgil-v0.1.3-linux-arm64.tar.gz"
+      sha256 "a8f102108e1c1a6521b285659333911a06fccc5ed543cde4ee38e23492a8d5c7"
     end
     on_intel do
-      url "https://github.com/leokang94/soopgil/releases/download/v0.1.2/soopgil-v0.1.2-linux-x64.tar.gz"
-      sha256 "61a633b3cbc848869e1c68102fffad3bda58be98ed278150f0efca673e6fcbe1"
+      url "https://github.com/leokang94/soopgil/releases/download/v0.1.3/soopgil-v0.1.3-linux-x64.tar.gz"
+      sha256 "442a270e417304b94fc6bd5280f422c73636cb1a218261908a3e398c74b01269"
     end
   end
 
